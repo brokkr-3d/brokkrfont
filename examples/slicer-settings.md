@@ -37,10 +37,10 @@ tested directly. "Uncovered" is text area with no plastic, added up over every g
 
 **Is Arachne enough? No.** It is the biggest single step, but on its own it still loses small dots.
 - **Classic walls** (Bambu's default profile) leave the most text uncovered and fill Bold's strokes with gap
-  fill. Serif Bold: 32 mm² with Classic, 3.2 mm² with Arachne alone, 1.3 mm² with the whole list. On the test
+  fill. Serif Bold: 32 mm² with Classic, 3.0 mm² with Arachne alone, 1.2 mm² with the whole list. On the test
   plates Classic loses 6–7 dots, among them the dot of the Light i at 8 mm (Serif) and a Bold 5 mm dot (Sans).
 - **Arachne on its own** still leaves holes where strokes cross and in the middle of dots (Serif Regular:
-  6.4 mm² with 0.4 mm lines). On the plates it loses small parts: 2 dots on the Serif face-down plate, 4 on the
+  6.3 mm² with 0.4 mm lines). On the plates it loses small parts: 2 dots on the Serif face-down plate, 4 on the
   embossed one and 6 on the Sans plate, all at 3–4 mm caps. On the debossed plate it loses the counter of the
   3 mm g and the ring hole of the 6 mm å.
 - **Minimum wall width 50 %** keeps the small dots: with it added to Arachne, the face-down and embossed
@@ -66,19 +66,19 @@ text. The width is the first layer's line width.
 
 | Settings | Serif text | Sans text | Serif background | Sans background |
 |---|---|---|---|---|
-| Classic walls, 0.5 mm (Bambu's default profile) | 6.28 / 4.81 / 31.99 | 2.63 / 8.69 / 12.29 | 7.11 / 8.53 / 11.56 | 3.80 / 4.15 / 3.13 |
-| Arachne only, 0.5 mm | 2.46 / 0.89 / 3.18 | 0.52 / 2.04 / 5.19 | 5.02 / 5.62 / 6.86 | 3.47 / 2.37 / 1.85 |
-| Arachne only, 0.4 mm | 2.48 / 6.40 / 3.09 | 0.50 / 6.17 / 4.75 | 4.63 / 5.84 / 6.81 | 2.18 / 0.80 / 3.11 |
-| Arachne + 50 %, 0.4 mm | 0.87 / 0.69 / 2.72 | 0.26 / 1.78 / 4.26 | 4.71 / 5.21 / 5.43 | 1.99 / 0.64 / 2.23 |
-| Arachne + 40°, 0.4 mm | 1.00 / 1.99 / 1.34 | 0.59 / 2.35 / 3.59 | 3.23 / 3.88 / 3.86 | 1.47 / 0.70 / 2.25 |
-| Arachne + transition length 40 %, 0.4 mm | 2.48 / 7.73 / 3.27 | 0.49 / 6.70 / 4.58 | 4.62 / 5.71 / 7.04 | 2.19 / 0.78 / 3.26 |
-| Arachne + 50 % + 40°, 0.4 mm | 0.96 / 0.58 / 2.25 | 0.30 / 0.47 / 3.22 | 3.30 / 3.36 / 3.95 | 1.15 / 0.61 / 1.44 |
-| Arachne + all three, 0.4 mm | 0.32 / 0.10 / 2.16 | 0.32 / 0.27 / 3.90 | 3.28 / 3.35 / 3.95 | 1.16 / 0.58 / 1.36 |
-| **Arachne + all three, 0.42 mm** | **0.29 / 0.83 / 1.25** | **0.28 / 0.18 / 1.51** | **1.60 / 1.08 / 0.95** | **0.71 / 0.26 / 0.38** |
-| Arachne + all three, 0.45 mm | 0.38 / 0.65 / 0.31 | 0.27 / 0.70 / 1.27 | 1.79 / 1.44 / 1.03 | 0.94 / 0.42 / 0.38 |
-| Arachne + all three, 0.5 mm | 0.70 / 0.63 / 0.05 | 0.27 / 0.79 / 0.65 | 2.95 / 2.41 / 1.58 | 1.38 / 0.66 / 0.72 |
+| Classic walls, 0.5 mm (Bambu's default profile) | 6.17 / 4.85 / 31.73 | 2.63 / 8.69 / 12.29 | 7.09 / 8.55 / 11.54 | 3.80 / 4.15 / 3.13 |
+| Arachne only, 0.5 mm | 2.32 / 0.89 / 3.05 | 0.52 / 2.04 / 5.19 | 5.00 / 5.62 / 6.85 | 3.47 / 2.37 / 1.85 |
+| Arachne only, 0.4 mm | 2.33 / 6.33 / 3.06 | 0.50 / 6.17 / 4.75 | 4.58 / 5.88 / 6.74 | 2.18 / 0.80 / 3.11 |
+| Arachne + 50 %, 0.4 mm | 0.87 / 0.67 / 2.70 | 0.26 / 1.78 / 4.26 | 4.66 / 5.25 / 5.40 | 1.99 / 0.64 / 2.23 |
+| Arachne + 40°, 0.4 mm | 0.95 / 1.99 / 1.34 | 0.59 / 2.35 / 3.59 | 3.17 / 3.89 / 3.86 | 1.47 / 0.70 / 2.25 |
+| Arachne + transition length 40 %, 0.4 mm | 2.33 / 7.64 / 3.23 | 0.49 / 6.70 / 4.58 | 4.57 / 5.75 / 6.97 | 2.19 / 0.78 / 3.26 |
+| Arachne + 50 % + 40°, 0.4 mm | 0.96 / 0.58 / 2.25 | 0.30 / 0.47 / 3.22 | 3.25 / 3.37 / 3.92 | 1.15 / 0.61 / 1.44 |
+| Arachne + all three, 0.4 mm | 0.32 / 0.10 / 2.16 | 0.32 / 0.27 / 3.90 | 3.22 / 3.36 / 3.94 | 1.16 / 0.58 / 1.36 |
+| **Arachne + all three, 0.42 mm** | **0.27 / 0.83 / 1.17** | **0.28 / 0.18 / 1.51** | **1.57 / 1.08 / 0.94** | **0.71 / 0.26 / 0.38** |
+| Arachne + all three, 0.45 mm | 0.37 / 0.66 / 0.31 | 0.27 / 0.70 / 1.27 | 1.77 / 1.46 / 1.01 | 0.94 / 0.42 / 0.38 |
+| Arachne + all three, 0.5 mm | 0.60 / 0.71 / 0.05 | 0.27 / 0.79 / 0.65 | 2.92 / 2.40 / 1.55 | 1.38 / 0.66 / 0.72 |
 
-Only Classic made gap fill: 1,588 mm in the Serif's Bold and 1,416 mm in the Sans's.
+Only Classic made gap fill: 1,589 mm in the Serif's Bold and 1,416 mm in the Sans's.
 
 ### The test plates
 The [example plates](.) sliced whole. The table counts text parts with no plastic in the worst text layer: out
